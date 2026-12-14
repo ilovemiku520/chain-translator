@@ -1,6 +1,8 @@
 # Chain Translator
 
-A small desktop translator for manually pasted text. Translate a selection or the full document into English, Chinese or Japanese. No clipboard monitoring and no bundled translation model.
+自用的小型桌面翻译器，用于将codex英文推理链摘要外部翻译成中文。可将所选内容或整篇文档翻译为英语、中文或日语。未制作监控剪贴板跟codex界面功能，也没内置翻译模型，需要自己选择翻译源模型并添加其apikey，配置好后点击勾选下面的保存api至本地pc，以便于再次运行不重新配置apikey。下方有token用量统计，点击查看。
+
+使用方式：把链接给ai，让它帮你下。
 
 ## Download
 
