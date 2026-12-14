@@ -1,0 +1,16 @@
+__pycache__/
+*.spec
+build/
+dist/
+.venv/
+*.zip
+*.tar.gz
+config.json
+.env
+*.dpapi
+*.sqlite*
+*.tmp
+*.pem
+*.key
+.env.*
+
