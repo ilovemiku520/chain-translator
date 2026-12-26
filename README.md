@@ -41,3 +41,7 @@ The window tests require a display. The mock tests use loopback only.
 ## Build
 
 Use Python 3.13 in a clean virtual environment. Install PyInstaller with python -m pip install pyinstaller==6.22.3 and run the platform command in .github/workflows/preview.yml on the target OS. The manual workflow tests and uploads unsigned preview artifacts only. It does not publish releases. Test each artifact on its target before distribution.
+
+## 许可
+
+本项目原创内容采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。
